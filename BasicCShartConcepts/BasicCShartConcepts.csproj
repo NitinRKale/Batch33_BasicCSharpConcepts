@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{D0111E8A-FA1B-4946-B931-7A5F3E57DCCD}</ProjectGuid>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>BasicCShartConcepts</RootNamespace>
+    <AssemblyName>BasicCShartConcepts</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AccessModifierDemo.cs" />
+    <Compile Include="ArithmeticalOperatorsDemo.cs" />
+    <Compile Include="ArrayDemo.cs" />
+    <Compile Include="AsignmentOperator.cs" />
+    <Compile Include="AsignmentOperatorDemo.cs" />
+    <Compile Include="Classess\AbstractBase.cs" />
+    <Compile Include="Classess\RegularClass.cs" />
+    <Compile Include="Classess\SealedClass.cs" />
+    <Compile Include="Classess\SubFolder\RegularSubClass.cs" />
+    <Compile Include="Classess\UserDefinedStaticClass.cs" />
+    <Compile Include="CollectionsDemos\ArrayListDemo.cs" />
+    <Compile Include="CollectionsDemos\HashTableDemo.cs" />
+    <Compile Include="CollectionsDemos\QueueDemo.cs" />
+    <Compile Include="CollectionsDemos\SortedListDemo.cs" />
+    <Compile Include="CollectionsDemos\StackDemo.cs" />
+    <Compile Include="DataTypeDemo.cs" />
+    <Compile Include="DelegateDemo.cs" />
+    <Compile Include="FunctionArgumentPassingDemo.cs" />
+    <Compile Include="GenericDemo\DictionaryDemo.cs" />
+    <Compile Include="GenericDemo\GenericSortedListDemo.cs" />
+    <Compile Include="GenericDemo\HashsetGenericDemo.cs" />
+    <Compile Include="GenericDemo\ListDemo.cs" />
+    <Compile Include="GenericDemo\QueueGenericDemo.cs" />
+    <Compile Include="GenericDemo\StackGenericDemo.cs" />
+    <Compile Include="Inheritance\HierarchicalInheritanceBase.cs" />
+    <Compile Include="Inheritance\InterfaceDemo.cs" />
+    <Compile Include="Inheritance\MultiLevelBase.cs" />
+    <Compile Include="Inheritance\MultipleBase.cs" />
+    <Compile Include="Inheritance\SingleInheritance.cs" />
+    <Compile Include="JaggedArrayDemo.cs" />
+    <Compile Include="LogicalOperators.cs" />
+    <Compile Include="MethodArgumentPassingDemo.cs" />
+    <Compile Include="MultiThreadingDemo.cs" />
+    <Compile Include="Polymorphism\ConstructorDemo.cs" />
+    <Compile Include="Polymorphism\FunctionOverloadingDemo.cs" />
+    <Compile Include="Polymorphism\FunctionOverridingDemo.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="RelationalOperatorDemo.cs" />
+    <Compile Include="TwoDimensionalArrayDemo.cs" />
+    <Compile Include="UserDefinedFunction.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
